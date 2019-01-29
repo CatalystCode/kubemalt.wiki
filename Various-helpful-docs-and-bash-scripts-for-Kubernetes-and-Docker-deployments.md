@@ -20,7 +20,23 @@ az aks get-credentials --resource-group <resource-group> --name <aks-cluster-nam
 Useful commands:
 
 ```
+alias k='kubectl'
 
+k config view
+
+k get services
+
+k describe pod <pod-name-or-prefix>
+
+k logs <pod-name>
+
+k port-forward <pod-name> 8080:8080
+
+k apply -f deployment.yaml
+
+k delete -f deployment.yaml
+
+k exec -it <pod-name> -- sh
 ```
 
 ## Connecting to a Private Container Registry
