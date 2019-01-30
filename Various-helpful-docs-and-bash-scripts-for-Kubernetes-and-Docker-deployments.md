@@ -46,4 +46,13 @@ k exec -it <pod-name> -- sh
 
 [Create through Azure Portal](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-get-started-portal)
 
+```
+
+kubectl create secret docker-registry <regcred-name> --docker-server=<repository-url> --docker-username <rbac-appId> --docker-password <rbac-password>
+
+kubectl get secret <regcred-name> --output="jsonpath={.data.\.dockerconfigjson}" | base64 --decode
+
+kubectl get secret <regcred-name> --output=yaml
+
+```
 
