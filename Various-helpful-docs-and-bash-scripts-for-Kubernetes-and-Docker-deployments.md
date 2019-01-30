@@ -40,3 +40,10 @@ k exec -it <pod-name> -- sh
 ```
 
 ## Connecting to a Private Container Registry
+[Azure Container Registry Documentation](https://docs.microsoft.com/en-us/azure/container-registry/)
+
+[Create through Azure Cli](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-get-started-azure-cli)
+
+[Create through Azure Portal](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-get-started-portal)
+
+
