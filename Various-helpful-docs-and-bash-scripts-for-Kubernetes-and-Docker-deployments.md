@@ -86,7 +86,17 @@ cd generated/prod
 kubectl apply --recursive -f .
 
 ```
+## Misc Docs and Links
+### Kubernetes
+- [Managing Computing Resources](https://kubernetes.io/docs/concepts/configuration/manage-compute-resources-container/)
+- [Assign Memory Resources](https://kubernetes.io/docs/tasks/configure-pod-container/assign-memory-resource/)
+- [Using a private repository](https://kubernetes.io/docs/concepts/containers/images/#using-a-private-registry)
+- [Kubernetes - Secrets](https://kubernetes.io/docs/concepts/configuration/secret/)
+- [Kubernetes - Distribute Credentials Securely Using Secrets](https://kubernetes.io/docs/tasks/inject-data-application/distribute-credentials-secure/)
+- [Annotations](https://www.weave.works/docs/cloud/latest/tasks/monitor/configuration-k8s/)
 
-
-
+### Prometheus and Grafana
+- [Spring Boot and Grafana](https://dzone.com/articles/monitoring-using-spring-boot-2-prometheus-and-graf)
+- [Spring Boot and Grafana 2](https://dzone.com/articles/monitoring-using-spring-boot-20-prometheus-and-gra)
+- [Grafana Dashboards](https://prometheus.io/docs/visualization/grafana/)
 
