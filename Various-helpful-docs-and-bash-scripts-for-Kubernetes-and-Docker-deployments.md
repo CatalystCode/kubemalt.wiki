@@ -76,7 +76,7 @@ git clone https://github.com/timfpark/fabrikate-cloud-native/
 cd fabrikate-cloud-native
 
 # Download Fabrikate (assuming you are using MacOS and need a Darwin release)
-curl https://github.com/Microsoft/fabrikate/releases/download/${FAB_VER}/fab-v-darwin-amd64.zip -Lo fab.zip
+curl https://github.com/Microsoft/fabrikate/releases/download/${FAB_VER}/fab-v${FAB_VER}-darwin-amd64.zip -Lo fab.zip
 unzip fab.zip
 rm fab.zip
 
