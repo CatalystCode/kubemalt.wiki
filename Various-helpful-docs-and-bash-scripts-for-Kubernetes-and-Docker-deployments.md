@@ -37,6 +37,14 @@ k apply -f deployment.yaml
 k delete -f deployment.yaml
 
 k exec -it <pod-name> -- sh
+
+k port-forward -n prometheus svc/prometheus-server 9090:80
+
+k port-forward -n grafana svc/grafana 3000:80
+
+k get secret -n grafana grafana -o yaml
+
+echo '<encoded byte64 str>' | base64 --decode
 ```
 
 ## Connecting to a Private Container Registry
