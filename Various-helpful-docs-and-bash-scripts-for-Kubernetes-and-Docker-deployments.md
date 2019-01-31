@@ -69,7 +69,7 @@ kubectl get secret <regcred-name> --output=yaml
 ```
 
 bash
-FAB_VER=0.1.3
+FAB_VER=0.1.4
 
 # Clone the Cloud Native Fabrikate stack
 git clone https://github.com/timfpark/fabrikate-cloud-native/
