@@ -108,11 +108,12 @@ kubectl apply --recursive -f .
 - [Spring Boot and Grafana 2](https://dzone.com/articles/monitoring-using-spring-boot-20-prometheus-and-gra)
 - [Grafana Dashboards](https://prometheus.io/docs/visualization/grafana/)
 
-### Jaeger
+### Jaeger/Tracing
 - [Java - configiguration via environment variables](https://github.com/jaegertracing/jaeger-client-java/tree/master/jaeger-core )
 - [Jaeger - ports and protocols](https://www.jaegertracing.io/docs/1.6/getting-started/#all-in-one-docker-image)
 - [Jaeger help](https://medium.com/jaegertracing/help-something-is-wrong-with-my-jaeger-installation-68874395a7a6)
 - [Using OpenTracing with Jaeger to collect Application Metrics in Kubernetes](https://developers.redhat.com/blog/2017/07/10/using-opentracing-with-jaeger-to-collect-application-metrics-in-kubernetes/)
+- [Distributed Tracing with Java “MicroDonuts”, Kubernetes and the Ambassador API Gateway](https://blog.getambassador.io/distributed-tracing-with-java-microdonuts-kubernetes-and-the-ambassador-api-gateway-ace15b62a89e)
 
 ### Remote Debugging
 - [Java Remote Debug for Applications Running in Kubernetes](http://blog.christianposta.com/kubernetes/java-remote-debug-for-applications-running-in-kubernetes/)
