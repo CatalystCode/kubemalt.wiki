@@ -110,4 +110,12 @@ kubectl apply --recursive -f .
 
 ### Jaeger
 - [Java - configiguration via environment variables](https://github.com/jaegertracing/jaeger-client-java/tree/master/jaeger-core )
+- [Jaeger - ports and protocols](https://www.jaegertracing.io/docs/1.6/getting-started/#all-in-one-docker-image)
+- [Jaeger help](https://medium.com/jaegertracing/help-something-is-wrong-with-my-jaeger-installation-68874395a7a6)
+- [Using OpenTracing with Jaeger to collect Application Metrics in Kubernetes](https://developers.redhat.com/blog/2017/07/10/using-opentracing-with-jaeger-to-collect-application-metrics-in-kubernetes/)
+
+### Remote Debugging
+- [Java Remote Debug for Applications Running in Kubernetes](http://blog.christianposta.com/kubernetes/java-remote-debug-for-applications-running-in-kubernetes/)
+- [Remote debugging Spring Boot on Kubernetes](https://itnext.io/remote-debugging-spring-boot-on-kubernetes-a5f96a40e5c0)
+- [How to Remotely Debug Application Running on Tomcat From Within Intellij IDEA](https://blog.trifork.com/2014/07/14/how-to-remotely-debug-application-running-on-tomcat-from-within-intellij-idea/)
 
