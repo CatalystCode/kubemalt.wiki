@@ -108,3 +108,6 @@ kubectl apply --recursive -f .
 - [Spring Boot and Grafana 2](https://dzone.com/articles/monitoring-using-spring-boot-20-prometheus-and-gra)
 - [Grafana Dashboards](https://prometheus.io/docs/visualization/grafana/)
 
+### Jaeger
+- [Java - configiguration via environment variables](https://github.com/jaegertracing/jaeger-client-java/tree/master/jaeger-core )
+
