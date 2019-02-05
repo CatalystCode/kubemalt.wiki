@@ -67,32 +67,36 @@ kubectl get secret <regcred-name> --output=yaml
 ## Fabrikate Deployment Commands
 
 ```
-
 bash
 FAB_VER=0.1.4
-
-# Clone the Cloud Native Fabrikate stack
+```
+Clone the Cloud Native Fabrikate stack
+```
 git clone https://github.com/timfpark/fabrikate-cloud-native/
 cd fabrikate-cloud-native
-
-# Download Fabrikate (assuming you are using MacOS and need a Darwin release)
+```
+Download Fabrikate (assuming you are using MacOS and need a Darwin release)
+```
 curl https://github.com/Microsoft/fabrikate/releases/download/${FAB_VER}/fab-v${FAB_VER}-darwin-amd64.zip -Lo fab.zip
 unzip fab.zip
 rm fab.zip
-
-# Generate k8s resources; neither command will actually install anything to your cluster
+```
+Generate k8s resources; neither command will actually install anything to your cluster
+```
 ./fab install
 ./fab generate prod
+```
+Apply the generate resources definitions
+You may encounter the following errors when applying the diff:
 
-# Apply the generate resources definitions
-# You may encounter the following errors when applying the diff:
-# Error from server (NotFound): error when creating "elasticsearch-fluentd-kibana/elasticsearch-curator.yaml": namespaces "elasticsearch" not found
-# Error from server (NotFound): error when creating "prometheus-grafana/grafana.yaml": namespaces "grafana" not found
-# These are caused due to the cluster not creating the namespaces in time before creating resources in them.
-# `kubectl apply` is an idempotent function, so it is safe to retry the command below to try and redeploy after a few seconds.
+`Error from server (NotFound): error when creating "elasticsearch-fluentd-kibana/elasticsearch-curator.yaml": namespaces "elasticsearch" not found`
+
+`Error from server (NotFound): error when creating "prometheus-grafana/grafana.yaml": namespaces "grafana" not found`
+These are caused due to the cluster not creating the namespaces in time before creating resources in them.
+`kubectl apply` is an idempotent function, so it is safe to retry the command below to try and redeploy after a few seconds.
+```
 cd generated/prod
 kubectl apply --recursive -f .
-
 ```
 ## Misc Docs and Links
 ### Kubernetes
