@@ -81,6 +81,10 @@ curl https://github.com/Microsoft/fabrikate/releases/download/${FAB_VER}/fab-v${
 unzip fab.zip
 rm fab.zip
 ```
+Add incubator repository to helm
+```
+helm repo add incubator https://kubernetes-charts-incubator.storage.googleapis.com/
+```
 Generate k8s resources; neither command will actually install anything to your cluster
 ```
 ./fab install
