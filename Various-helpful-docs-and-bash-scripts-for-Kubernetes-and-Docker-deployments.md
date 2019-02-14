@@ -1,4 +1,8 @@
 # Various helpful docs and bash scripts for Kubernetes and Docker deployments
+## Kube Context and Env
+[Kubectx](https://github.com/ahmetb/kubectx)
+[Cli Fuzzy Finder](https://github.com/junegunn/fzf)
+
 ## Azure CLI
 [Creating an AKS Cluster](https://docs.microsoft.com/en-us/azure/aks/kubernetes-walkthrough#create-aks-cluster)
 
