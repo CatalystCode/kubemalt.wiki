@@ -1,5 +1,5 @@
 # Various helpful docs and bash scripts for Kubernetes and Docker deployments
-## Kube Context and Env
+## Kube Context and Namespace Tool
 [Kubectx](https://github.com/ahmetb/kubectx)
 [Cli Fuzzy Finder](https://github.com/junegunn/fzf)
 
