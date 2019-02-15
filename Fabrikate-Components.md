@@ -7,3 +7,4 @@
 | Cloud Native       | https://github.com/timfpark/fabrikate-cloud-native/                 |
 | Jaeger             | https://github.com/bnookala/fabrikate-jaeger/                       |
 | Istio              | https://github.com/evanlouie/fabrikate-istio/                       |
+| Linkerd2           | https://github.com/edaena/fabrikate-linkerd                         |
