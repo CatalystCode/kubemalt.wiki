@@ -92,7 +92,7 @@ helm repo add incubator https://kubernetes-charts-incubator.storage.googleapis.c
 Generate k8s resources; neither command will actually install anything to your cluster
 ```
 ./fab install
-./fab generate prod
+./fab generate prod --no-validation
 ```
 Apply the generate resources definitions
 You may encounter the following errors when applying the diff:
