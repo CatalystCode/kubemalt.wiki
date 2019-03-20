@@ -23,8 +23,7 @@ A solution built for a customer (Inside Sales) by Devdatta Waghdhare and Viniciu
   * Azure RBAC role with `Contributor` and `Monitoring Metrics Publisher` roles for targeted Resource(eg. AzureCluster)
 * Steps:
   * Configure Prometheus URL, custom metric namespace and queried metrics in [values.yaml](https://csefy19.visualstudio.com/CSE-ART-Escalations/_git/CSE-ART-Escalations?path=%2FInsideSales%2FPrometheusToAzureMonitor%2Fcharts%2Fpromazuremonitor%2Fvalues.yaml&version=GBmaster&line=22&lineStyle=plain&lineEnd=37&lineStartColumn=9&lineEndColumn=12) and cronjob schedule.
-  * In `deployment` directory, deploy via script:
-    * `sh install_helm_chart.sh -a <AzureResourceID> -b <AzureADClientID> -c <AzureADClientSecret> -d <AzureADTenantID> -e <AzureMonitorRegion> -f <tag> -g <AksNamespace> -h <PromToAzureMonitorCMD> -i <RepoImageName> -n <ChartName> -m <helmLog:Boolean> -o <deleteBeforeUpdate:Boolean>`
+  * In `deployment` directory, deploy via script: `sh install_helm_chart.sh -a <AzureResourceID> -b <AzureADClientID> -c <AzureADClientSecret> -d <AzureADTenantID> -e <AzureMonitorRegion> -f <tag> -g <AksNamespace> -h <PromToAzureMonitorCMD> -i <RepoImageName> -n <ChartName> -m <helmLog:Boolean> -o <deleteBeforeUpdate:Boolean>` where: 
     * `<AzureResourceID>`
       * Full resource ID
         * `az aks show --resource-group <resource group> --name <cluster name> --query "id" --output table`
@@ -60,10 +59,10 @@ A solution built for a customer (Inside Sales) by Devdatta Waghdhare and Viniciu
       * eg. `prom2azurechart `
     * `<helmLog:Boolean>`
       * Helm install debug dry-run
-      * `true` or `false`
+      * ie. `true` or `false`
     * `<deleteBeforeUpdate:Boolean>`
       * Helm delete before update
-      * `true` or `false`
+      * ie. `true` or `false`
 
 ### Troubleshooting
 If the docker image is unable to be built or run, try adding this to the Dockerfile:
