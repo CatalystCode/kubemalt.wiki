@@ -67,6 +67,7 @@ A solution built for a customer (Inside Sales) by Devdatta Waghdhare and Viniciu
 
 ### Troubleshooting
 If the docker image is unable to be built or run, try adding this to the Dockerfile:
+
 `RUN mkdir /lib64 && ln -s /lib/libc.musl-x86_64.so.1 /lib64/ld-linux-x86-64.so.2`
 
 ## Azure Monitor
