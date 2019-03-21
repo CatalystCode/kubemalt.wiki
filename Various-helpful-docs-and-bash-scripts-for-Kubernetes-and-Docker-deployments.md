@@ -69,10 +69,11 @@ kubectl get secret <regcred-name> --output=yaml
 ```
 
 ## Fabrikate Deployment Commands
+Get latest release version [here.](https://github.com/Microsoft/fabrikate/releases)
 
 ```
 bash
-FAB_VER=0.3
+FAB_VER=0.3.0
 ```
 Clone the Cloud Native Fabrikate stack
 ```
