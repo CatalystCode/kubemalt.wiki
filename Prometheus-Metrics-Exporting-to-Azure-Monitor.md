@@ -69,6 +69,10 @@ If the docker image is unable to be built or run, try adding this to the Dockerf
 
 `RUN mkdir /lib64 && ln -s /lib/libc.musl-x86_64.so.1 /lib64/ld-linux-x86-64.so.2`
 
+## Prometheus
+* [Querying Basics](https://prometheus.io/docs/prometheus/latest/querying/basics/)
+* [Querying Examples](https://prometheus.io/docs/prometheus/latest/querying/examples/)
+
 ## Azure Monitor
 [Custom Metrics in Azure Monitor](https://docs.microsoft.com/en-us/azure/azure-monitor/platform/metrics-custom-overview)
 
