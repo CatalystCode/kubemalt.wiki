@@ -90,3 +90,6 @@ If the docker image is unable to be built or run, try adding this to the Dockerf
 | String length for metric namespaces, metric names, dimension keys, and dimension values | 256 characters |
 
 **An active time series is defined as any unique combination of metric, dimension key, or dimension value that has had metric values published in the past 12 hours.*
+
+##### [Custom Metrics](https://docs.microsoft.com/en-us/azure/azure-monitor/platform/metrics-custom-overview)
+> Azure Monitor stores all metrics at one-minute granularity intervals.
