@@ -93,3 +93,7 @@ If the docker image is unable to be built or run, try adding this to the Dockerf
 
 ##### [Custom Metrics](https://docs.microsoft.com/en-us/azure/azure-monitor/platform/metrics-custom-overview)
 > Azure Monitor stores all metrics at one-minute granularity intervals.
+
+[Azure Monitor Rest API](https://docs.microsoft.com/en-us/azure/azure-monitor/platform/rest-api-walkthrough)
+
+[Azure Monitor Rest API Reference](https://docs.microsoft.com/en-us/rest/api/monitor/)
