@@ -97,3 +97,8 @@ If the docker image is unable to be built or run, try adding this to the Dockerf
 [Azure Monitor Rest API](https://docs.microsoft.com/en-us/azure/azure-monitor/platform/rest-api-walkthrough)
 
 [Azure Monitor Rest API Reference](https://docs.microsoft.com/en-us/rest/api/monitor/)
+
+
+[Azure Keyvault](https://docs.microsoft.com/en-us/azure/key-vault/quick-create-cli)
+
+[Kubernetes-KeyVault-FlexVolume](https://github.com/Azure/kubernetes-keyvault-flexvol#option-1---service-principal)
