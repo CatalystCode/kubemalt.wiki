@@ -100,6 +100,10 @@ If the docker image is unable to be built or run, try adding this to the Dockerf
 
 **An active time series is defined as any unique combination of metric, dimension key, or dimension value that has had metric values published in the past 12 hours.*
 
+Data is limited at 1 minute intervals.
+
+Alerting via Azure Monitor may take up to 1.5 minutes.
+
 ##### [Custom Metrics](https://docs.microsoft.com/en-us/azure/azure-monitor/platform/metrics-custom-overview)
 > Azure Monitor stores all metrics at one-minute granularity intervals.
 
