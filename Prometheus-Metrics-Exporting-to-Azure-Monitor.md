@@ -3,6 +3,13 @@ A Service to export queryable Prometheus Metrics to Azure Monitor for aggregatio
 
 [Sample Jackson exposed Prometheus Metrics.](http://52.158.233.156/api/actuator/prometheus)
 
+## Fabrike Deployment:
+References for deploying through [Fabrikate](https://github.com/microsoft/fabrikate):
+
+* [Helm chart](https://github.com/mtarng/prometheus-to-azure-monitor)
+* [Sample Fabrikate HLD](https://github.com/mtarng/prom2azure-hld)
+* [TBD OSS Repository for source code](https://github.com/mtarng/prom2azure-private)
+
 ## Example Service:
 ### [Prometheus Exporter for Azure Monitor](https://csefy19.visualstudio.com/CSE-ART-Escalations/_git/CSE-ART-Escalations?path=%2FInsideSales%2FREADME.md&version=GBmaster)
 A solution built for a customer (Inside Sales) by Devdatta Waghdhare and Vinicius Souza. Permission has been given to open source this into a generic service/library. We need to look into steps needed to audit this first. Where can we find resources for this? Are there other tools?:
