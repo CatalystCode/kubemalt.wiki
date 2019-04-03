@@ -8,6 +8,8 @@ References for deploying through [Fabrikate](https://github.com/microsoft/fabrik
 
 * [Helm chart](https://github.com/mtarng/prometheus-to-azure-monitor)
 * [Sample Fabrikate HLD](https://github.com/mtarng/prom2azure-hld)
+  * Modify [/config/common.yaml](https://github.com/mtarng/prom2azure-hld/blob/master/config/common.yaml) to change prometheus queries.
+  * Modify [/config/prod.yaml](https://github.com/mtarng/prom2azure-hld/blob/master/config/prod.yaml) or whichever env component to add service principal auth components needed to write to Azure Metrics. (requirements listed below)
 * [TBD OSS Repository for source code](https://github.com/mtarng/prom2azure-private)
 
 ## Example Service:
