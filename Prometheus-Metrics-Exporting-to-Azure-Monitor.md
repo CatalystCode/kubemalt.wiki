@@ -87,6 +87,8 @@ If the docker image is unable to be built or run, try adding this to the Dockerf
 
 ### Current limitations as defined by Documentation
 
+[Identified bug that prevents query/metric names with commas](https://dev.azure.com/csefy19/CSE%20Feedback/_workitems/edit/207419)
+
 ##### [REST API Documentation](https://docs.microsoft.com/en-us/azure/azure-monitor/platform/metrics-store-custom-rest-api)
 
 ##### [Supported Regions](https://docs.microsoft.com/en-us/azure/azure-monitor/platform/metrics-custom-overview#supported-regions)
