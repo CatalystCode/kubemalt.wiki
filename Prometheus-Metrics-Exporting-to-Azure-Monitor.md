@@ -3,7 +3,7 @@ A Service to export queryable Prometheus Metrics to Azure Monitor for aggregatio
 
 [Sample Jackson exposed Prometheus Metrics.](http://52.158.233.156/api/actuator/prometheus)
 
-## Fabrike Deployment:
+## Fabrikate Deployment:
 References for deploying through [Fabrikate](https://github.com/microsoft/fabrikate):
 
 * [Helm chart](https://github.com/mtarng/prometheus-to-azure-monitor)
