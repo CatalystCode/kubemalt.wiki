@@ -13,7 +13,7 @@ References for deploying through [Fabrikate](https://github.com/microsoft/fabrik
 * [OSS Repository for source code](https://github.com/microsoft/prometheus-to-azure-monitor)
 
 ## Example Service:
-### [Prometheus Exporter for Azure Monitor]
+### Prometheus Exporter for Azure Monitor
 A solution built for a customer by Devdatta Waghdhare and Vinicius Souza. Permission has been given to open source this into a generic service/library. We need to look into steps needed to audit this first. Where can we find resources for this? Are there other tools?:
 * **https://docs.opensource.microsoft.com/tools/cg.html**
 * https://docs.opensource.microsoft.com/
