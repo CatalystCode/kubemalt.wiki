@@ -7,7 +7,7 @@ A Service to export queryable Prometheus Metrics to Azure Monitor for aggregatio
 References for deploying through [Fabrikate](https://github.com/microsoft/fabrikate):
 
 * [Helm chart](https://github.com/mtarng/prometheus-to-azure-monitor)
-* [Sample Fabrikate HLD](https://github.com/mtarng/prom2azure-hld)
+* [Sample Fabrikate HLD](https://github.com/mtarng/fabrikate-prom2azure-hld/)
   * Modify [/config/common.yaml](https://github.com/mtarng/prom2azure-hld/blob/master/config/common.yaml) to change prometheus queries.
   * Modify [/config/prod.yaml](https://github.com/mtarng/prom2azure-hld/blob/master/config/prod.yaml) or whichever env component to add service principal auth components needed to write to Azure Metrics. (requirements listed below)
 * [OSS Repository for source code](https://github.com/microsoft/prometheus-to-azure-monitor)
